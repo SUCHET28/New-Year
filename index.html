@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>New Year 2027 Countdown — IST</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <canvas id="fireworks-canvas" aria-hidden="true"></canvas>
+  <div class="sky-glow" aria-hidden="true"></div>
+
+  <main class="stage">
+    <!-- Pre-Midnight Countdown View -->
+    <section id="countdown-view" class="view view--active" aria-live="polite">
+      <div class="badge">
+        <span class="badge__dot" aria-hidden="true"></span>
+        <span>Asia/Kolkata (IST) &bull; <time id="ist-clock">--:--:--</time></span>
+      </div>
+
+      <p class="eyebrow">Goodbye 2026 &bull; Hello Tomorrow</p>
+      <h1 class="countdown-title">Counting Down to <span>2027</span></h1>
+      <p class="countdown-subtitle">
+        Every second brings a fresh chapter. Stay until midnight IST for the celebration.
+      </p>
+
+      <div class="countdown-grid" role="timer" aria-label="Time remaining until 2027 in IST">
+        <div class="time-card">
+          <span id="days" class="time-card__value">00</span>
+          <span class="time-card__label">Days</span>
+        </div>
+        <div class="time-card">
+          <span id="hours" class="time-card__value">00</span>
+          <span class="time-card__label">Hours</span>
+        </div>
+        <div class="time-card">
+          <span id="minutes" class="time-card__value">00</span>
+          <span class="time-card__label">Minutes</span>
+        </div>
+        <div class="time-card time-card--seconds">
+          <span id="seconds" class="time-card__value">00</span>
+          <span class="time-card__label">Seconds</span>
+        </div>
+      </div>
+
+      <p class="hint">Click or tap anywhere to launch a firework</p>
+    </section>
+
+    <!-- Midnight & Post-Midnight Celebration View -->
+    <section
+      id="celebration-view"
+      class="view view--celebration"
+      aria-live="assertive"
+      hidden
+    >
+      <div class="celebration-badge">January 1, 2027 &bull; 12:00 AM IST</div>
+
+      <h1 class="celebration-title">🎉 Happy New Year 2027 🎉</h1>
+
+      <p class="celebration-message">
+        As the final seconds fade, step into 2027 with fresh energy and new possibilities.
+        Let this moment be a reminder: progress doesn’t need to be loud, only steady.
+        Carry one hope, one habit, one promise forward. Celebrate how far you’ve come—and
+        welcome what’s ahead.
+      </p>
+
+      <p class="celebration-wish">Wishing you light, courage, and quiet joy all year long.</p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
